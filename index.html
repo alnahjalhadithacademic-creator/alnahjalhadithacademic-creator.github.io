@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أكاديمية النهج الحديث التعليمية الإلكترونية</title>
+<style>
+@import url('https://googleapis.com');
+:root{--p:#0f172a;--s:#1e40af;--a:#f59e0b;--bg:#f8fafc;--t:#1e293b}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Tajawal',sans-serif}
+body{background:var(--bg);color:var(--t);line-height:1.6;scroll-behavior:smooth}
+nav{background:var(--p);color:#fff;padding:10px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:999}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--a);font-weight:800;font-size:1.1rem}
+.brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--a);background:#fff}
+.nav-links a{color:#fff;text-decoration:none;margin-right:10px;font-size:.85rem}
+.hero{background:linear-gradient(135deg,var(--p),var(--s));color:#fff;padding:35px 15px;text-align:center}
+.hero-logo{width:85px;height:85px;border-radius:50%;object-fit:cover;border:3px solid var(--a);background:#fff;margin:0 auto 12px;display:block}
+.hero h1{font-size:1.55rem;font-weight:800;margin-bottom:8px}
+.hero p{font-size:.9rem;color:#cbd5e1;max-width:600px;margin:0 auto 18px}
+.btn-m{background:var(--a);color:var(--p);padding:10px 25px;border-radius:25px;text-decoration:none;font-weight:800;display:inline-block;margin-bottom:20px}
+.hero-img{width:100%;max-width:600px;border-radius:14px;border:2px solid rgba(255,255,255,.2);display:block;margin:auto}
+section{padding:30px 15px;max-width:1000px;margin:auto}
+.title{text-align:center;color:var(--p);font-size:1.35rem;font-weight:800;margin-bottom:18px}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-bottom:20px}
+.tab{background:#fff;color:var(--p);border:1px solid #cbd5e1;padding:6px 14px;border-radius:20px;font-size:.8rem;font-weight:700;cursor:pointer}
+.tab.active{background:var(--s);color:#fff;border-color:var(--s)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:15px}
+.card{background:#fff;border-radius:12px;padding:18px;border:1px solid #e2e8f0;display:flex;flex-direction:column;justify-content:space-between}
+.badge{background:#dbeafe;color:var(--s);padding:3px 10px;border-radius:15px;font-size:.72rem;font-weight:700;align-self:flex-start;margin-bottom:8px}
+.card h3{font-size:1.05rem;margin-bottom:6px;color:var(--p)}
+.card p{font-size:.85rem;color:#64748b;margin-bottom:12px}
+.btn-c{display:block;text-align:center;background:var(--s);color:#fff;padding:9px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.85rem}
+.v-box{background:#fff;padding:22px 15px;border-radius:14px;border:1px solid #cbd5e1;max-width:500px;margin:auto;text-align:center}
+.v-box input{width:100%;padding:10px;margin:12px 0;border:2px solid #cbd5e1;border-radius:8px;font-size:.95rem;text-align:center}
+.v-box button{background:var(--p);color:#fff;border:none;padding:10px;border-radius:8px;font-size:.95rem;font-weight:700;cursor:pointer;width:100%}
+#res{margin-top:12px;padding:10px;border-radius:8px;font-weight:700;display:none}
+.ok{background:#dcfce7;color:#166534}.no{background:#fee2e2;color:#991b1b}
+.c-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.c-card{background:#fff;border-radius:12px;padding:15px;border:1px solid #e2e8f0;text-align:center}
+.c-card.dir{border-top:4px solid var(--a);background:#fffbeb}
+.c-card p{color:#64748b;font-size:.85rem;margin:6px 0 10px;direction:ltr;font-weight:700}
+.btn-w{display:inline-block;background:#25d366;color:#fff;padding:7px 15px;border-radius:20px;text-decoration:none;font-size:.8rem;font-weight:700}
+.wa-w{position:fixed;bottom:18px;left:18px;z-index:1000}
+.wa-b{background:#25d366;color:#fff;border:none;padding:11px 16px;border-radius:50px;font-weight:700;font-size:.85rem;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.wa-m{display:none;position:absolute;bottom:48px;left:0;background:#fff;width:220px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.2);border:1px solid #e2e8f0;overflow:hidden}
+.wa-m a{display:block;padding:10px 14px;color:var(--p);text-decoration:none;font-size:.82rem;font-weight:700;border-bottom:1px solid #f1f5f9}
+footer{background:var(--p);color:#cbd5e1;text-align:center;padding:16px;font-size:.8rem;margin-top:25px}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#" class="brand"><img src="T401759523269416.png" alt="شعار"><span>النهج الحديث</span></a>
+  <div class="nav-links"><a href="#courses">الأقسام</a><a href="#verify">الشهادات</a><a href="#contact">تواصل</a></div>
+</nav>
+<div class="hero">
+  <img src="T401759523269416.png" alt="شعار" class="hero-logo">
+  <h1>أكاديمية النهج الحديث التعليمية الإلكترونية</h1>
+  <p>منصة تعليمية معتمدة تقدم برامج تدريبية وأكاديمية متطورة في شتى المجالات لبناء جيل مبدع ومؤهل لسوق العمل.</p>
+  <a href="#courses" class="btn-m">استكشف أقسام الأكاديمية</a>
+  <img src="c3be6664-53a2-4985-9a99-0a26a78a7be7.png" alt="التعليم عن بعد" class="hero-img">
+</div>
+<section id="courses">
+  <h2 class="title">أقسام وبرامج الأكاديمية المعتمدة</h2>
+  <div class="tabs">
+    <button class="tab active" onclick="fSec('all',this)">الكل</button>
+    <button class="tab" onclick="fSec('med',this)">الدورات الطبية</button>
+    <button class="tab" onclick="fSec('dev',this)">التنمية البشرية</button>
+    <button class="tab" onclick="fSec('tut',this)">دروس التقوية</button>
+    <button class="tab" onclick="fSec('tech',this)">التخصصات الفنية</button>
+    <button class="tab" onclick="fSec('adm',this)">الدورات الإدارية</button>
+  </div>
+  <div class="grid">
+    <div class="card item med"><div><span class="badge">الدورات الطبية</span><h3>الإسعافات الأولية والرعاية الصحية</h3><p>مهارات التعامل مع الحالات الطارئة، قياس العلامات الحيوية، وأساسيات التمريض.</p></div><a href="https://wa.me" target="_blank" class="btn-c">سجل الآن</a></div>
+    <div class="card item dev"><div><span class="badge">الثقافة والتنمية البشرية</span><h3>تطوير الذات والمهارات القيادية</h3><p>برامج متخصصة في الثقة بالنفس، فن الإلقاء، التفكير الإبداعي، وبناء الشخصية.</p></div><a href="https://wa.me" target="_blank" class="btn-c">سجل الآن</a></div>
+    <div class="card item tut"><div><span class="badge">دروس التقوية</span><h3>دروس التقوية الدراسية والجامعية</h3><p>شرح مبسط وتفاعلي للمواد العلمية واللغات مع متابعة مستمرة واختبارات دورية.</p></div><a href="https://wa.me" target="_blank" class="btn-c">سجل الآن</a></div>
+    <div class="card item tech"><div><span class="badge">التخصصات الفنية والدبلومات</span><h3>دبلوم الحاسوب والتحول الرقمي</h3><p>تأهيل عملي في تطبيقات الأوفيس، التصميم الجرافيكي، وصيانة البرمجيات.</p></div><a href="https://wa.me" target="_blank" class="btn-c">سجل الآن</a></div>
+    <div class="card item adm"><div><span class="badge">الدورات الإدارية</span><h3>إدارة الأعمال والسكرتارية التنفيذية</h3><p>إتقان مهارات التخطيط الإداري، كتابة التقارير، وإدارة المشاريع والموارد البشرية.</p></div><a href="https://wa.me" target="_blank" class="btn-c">سجل الآن</a></div>
+  </div>
+</section>
+<section id="verify">
+  <h2 class="title">التحقق من الشهادات</h2>
+  <div class="v-box">
+    <p>أدخل الرقم التسلسلي للشهادة للتحقق من اعتمادها في سجلات الأكاديمية</p>
+    <input type="text" id="cIn" placeholder="مثال: NH-101">
+    <button onclick="vCert()">تحقق من الشهادة</button>
+    <div id="res"></div>
+  </div>
+</section>
+<section id="contact">
+  <h2 class="title">إدارة الأكاديمية وخدمة الطلاب</h2>
+  <div class="c-grid">
+    <div class="c-card dir"><h4>مدير الأكاديمية</h4><p>+967 712 945 569</p><a href="https://wa.me" target="_blank" class="btn-w">مراسلة المدير 💬</a></div>
+    <div class="c-card"><h4>القبول والتسجيل (1)</h4><p>+967 774 784 139</p><a href="https://wa.me" target="_blank" class="btn-w">تواصل واتساب 💬</a></div>
+    <div class="c-card"><h4>القبول والتسجيل (2)</h4><p>+967 714 410 820</p><a href="https://wa.me" target="_blank" class="btn-w">تواصل واتساب 💬</a></div>
+    <div class="c-card"><h4>شؤون الطلاب والشهادات</h4><p>+967 712 755 981</p><a href="https://wa.me" target="_blank" class="btn-w">تواصل واتساب 💬</a></div>
+  </div>
+</section>
+<div class="wa-w">
+  <div class="wa-m" id="waM">
+    <a href="https://wa.me" target="_blank">👤 مدير الأكاديمية</a>
+    <a href="https://wa.me" target="_blank">📋 القبول والتسجيل (1)</a>
+    <a href="https://wa.me" target="_blank">📋 القبول والتسجيل (2)</a>
+    <a href="https://wa.me" target="_blank">🎓 شؤون الطلاب والشهادات</a>
+  </div>
+  <button class="wa-b" onclick="tWa()">تواصل معنا 💬</button>
+</div>
+<footer><p>جميع الحقوق محفوظة &copy; 2026 أكاديمية النهج الحديث التعليمية الإلكترونية</p></footer>
+<script>
+const db={"NH-101":"✅ شهادة معتمدة | الاسم: نموذج تجريبي | البرنامج: دبلوم الإدارة الحديثة"};
+function vCert(){const c=document.getElementById("cIn").value.trim().toUpperCase(),r=document.getElementById("res");r.style.display="block";r.className=db[c]?"ok":"no";r.innerHTML=db[c]||"❌ رقم الشهادة غير موجود."}
+function tWa(){const m=document.getElementById("waM");m.style.display=m.style.display==="block"?"none":"block"}
+function fSec(cat,btn){document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.item').forEach(i=>{i.style.display=(cat==='all'||i.classList.contains(cat))?'flex':'none'})}
+</script>
+</body>
+  </html>
+                                      
